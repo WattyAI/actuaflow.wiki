@@ -17,7 +17,7 @@
 <p><strong>The package is in early development.</strong> Only a subset of the intended functionality exists. This wiki is explicit throughout about what is implemented versus what is planned.</p>
 <hr>
 <h2>Why we built it</h2>
-<p>The immediate motivation was practical frustration. Building a pricing model in Python requires too much from-scratch work that every pricing team duplicates independently: implementing IRLS, writing credibility weighting per project, building lift curves and A/E plots that every actuary needs but no library provides, manually converting model coefficients into tariff relativities, and deploying by emailing a notebook to IT and waiting.</p>
+<p>The immediate motivation was practical frustration. Building a pricing model in Python requires too much from-scratch work that every pricing team duplicates independently: implementing IRLS, writing credibility weighting per project, building lift curves and A/E plots that every actuary needs but which is not contained in one library, manually converting model coefficients into tariff relativities, and deploying by emailing a notebook to IT and waiting.</p>
 <p>The longer-term motivation is structural. Regulators are increasingly expecting documented, auditable, reproducible pricing model development. Insurers and MGAs that treat pricing as a software engineering problem — with version control, automated testing, immutable audit trails, and proper CI/CD — will have a material advantage. ActuaFlow is the infrastructure that makes that achievable without each team building their own.</p>
 <hr>
 <h2>Current state</h2>
