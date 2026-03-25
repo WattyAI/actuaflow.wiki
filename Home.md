@@ -11,18 +11,6 @@
 <p><strong>Non-life insurance pricing in Python — from raw data to deployed model.</strong><br>
 </blockquote>
 <hr>
-<h2>Table of Contents</h2>
-<ol>
-<li>What is ActuaFlow?</a></li>
-<li>Why we built it</a></li>
-<li>Current state</a></li>
-<li>What exists today</a></li>
-<li>Where it is going</a></li>
-<li>Roadmap at a glance</a></li>
-<li>Design philosophy</a></li>
-<li>Contributing</a></li>
-</ol>
-<hr>
 <h2>What is ActuaFlow?</h2>
 <p>ActuaFlow is a Python package for <strong>non-life insurance pricing</strong>. The long-term goal is to cover the complete pricing workflow: loading and cleaning data, fitting frequency and severity GLMs, applying credibility weighting, building a tariff, optimising rates, producing governance documentation, and shipping a production-ready scoring bundle — all from one coherent API.</p>
 <p>Most actuarial Python work today happens across scattered notebooks, bespoke scripts, and Excel spreadsheets stitched together with manual steps. ActuaFlow aims to replace that fragmentation with a package that is opinionated about the correct sequence of steps, enforces good practices automatically, and fits into an insurer or MGA's existing data pipeline rather than requiring one built around it.</p>
