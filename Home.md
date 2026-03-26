@@ -68,11 +68,8 @@ pre-commit install
 pytest
 </code></pre>
 <p>When contributing: add type hints and a docstring, cite the actuarial source for any statistical method (e.g. Mack 1993, ASOP No. 25), add at least one unit test. PRs run against Python 3.10, 3.11, and 3.12 on Ubuntu.</p>
-<hr>
-<p><em>ActuaFlow is maintained by its contributors. It is not affiliated with any actuarial standards body.</em></p></body></html><!--EndFragment-->
 </body>
 </html>
----
 
 ## What exists today
 
