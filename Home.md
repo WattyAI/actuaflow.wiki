@@ -72,23 +72,6 @@ pytest
 <p><em>ActuaFlow is maintained by its contributors. It is not affiliated with any actuarial standards body.</em></p></body></html><!--EndFragment-->
 </body>
 </html>
-
-## Current state
-
-> **March 2026** — Phase 0 is complete. Phase 1 is roughly 40% done.
-
-| Phase | What it covers | Status |
-|-------|---------------|--------|
-| **Phase 0** | CI/CD, config, model save/load/compare | ✅ Complete |
-| **Phase 1** | Core GLMs, credibility, ZI models, diagnostics | 🔄 In progress — 5 of 13 items done |
-| Phase 2 | Tariff builder, rate optimiser, GAM, compliance | ⏳ Not started |
-| Phase 3 | REST API, plugins, ONNX, Docker, AutoML | ⏳ Not started |
-| Phase 4 | Monitoring, audit log, governance, fairness | ⏳ Not started |
-| Phase 5 | Rust engine, IBNR, spatial GLM, .aflow bundles | ⏳ Not started |
-| Phase 6 | 7 actuarial visualisation charts | ⏳ Not started |
-
-Three additional items (guided workflow object, auto-documentation, interactive what-if simulator) are fully specified and queued but not yet assigned to a phase — they were designed after Phase 0 closed.
-
 ---
 
 ## What exists today
